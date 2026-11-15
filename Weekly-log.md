@@ -1,17 +1,17 @@
 # 04/11/2026 log
 
-- buckduckey: Initial commit, repository created.
+- Maan: Initial commit, repository created.
 
 # 10/11/2026 log
 
-- buckduckey: Created the web session and a small test.
+- Maan: Created the web session and a small test.
 - kaiH-uni: Added files via upload.
 
 # 11/11/2026 log
 
 - kova-css: Stopped tracking .vscode and added it to .gitignore.
 - kaiH-uni: Updated a function based on review comments.
-- buckduckey: Merged pull requests #1 (kaiH-uni) and #2 (kova-css).
+- Maan: Merged pull requests #1 (kaiH-uni) and #2 (kova-css).
 
 ---
 
